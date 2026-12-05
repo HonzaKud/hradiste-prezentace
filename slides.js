@@ -1,4 +1,4 @@
-// Poradi objektu urcuje poradi snimku.
+// Pořadí objektů určuje pořadí snímků. Fotky odkazují na zmenšené kopie.
 window.SLIDES = [
   {
     "id": "s01",
@@ -51,6 +51,24 @@ window.SLIDES = [
         "src": "assets/photos/IMG_20230213_161621.jpg",
         "alt": "Odvodnění komunikace",
         "original": "IMG_20230213_161621.jpg"
+      }
+    ]
+  },
+  {
+    "id": "s36",
+    "title": "Dokumenty pro rozvoj a správu obce",
+    "text": "Strategický plán rozvoje obce 2025–2031 a hydrogeologický posudek veřejného pohřebiště.",
+    "date": "Rozvoj a správa obce",
+    "images": [
+      {
+        "src": "assets/photos/strategicky-plan.png",
+        "alt": "Strategický plán rozvoje obce Hradiště 2025–2031",
+        "original": "strategický plán.png"
+      },
+      {
+        "src": "assets/photos/verejne-pohrebiste.png",
+        "alt": "Hydrogeologický posudek veřejného pohřebiště",
+        "original": "Hradiště veřejné pohřebiště.png"
       }
     ]
   },
