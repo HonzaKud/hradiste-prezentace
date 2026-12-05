@@ -532,7 +532,7 @@ window.SLIDES = [
   {
     "id": "s35",
     "title": "Sportovní úspěch Pavlíny Horálkové",
-    "text": "Medaile z mistrovství světa v hokejbalu.",
+    "text": "Medaile z mistrovství světa v ledním hokeji.",
     "date": "Sport v obci",
     "images": [
       {
@@ -566,3 +566,4 @@ window.SLIDES = [
     ]
   }
 ];
+
