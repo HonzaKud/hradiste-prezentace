@@ -7,12 +7,12 @@ window.SLIDES = [
     "date": "Úvod",
     "images": [
       {
-        "src": "assets/photos/IMG_20251102_150724.jpg",
+        "src": "assets/photos/IMG_20251102_150724.webp",
         "alt": "Obec Hradiště",
         "original": "IMG_20251102_150724.jpg"
       },
       {
-        "src": "assets/photos/IMG_20250611_193513.jpg",
+        "src": "assets/photos/IMG_20250611_193513.webp",
         "alt": "Obec Hradiště",
         "original": "IMG_20250611_193513.jpg"
       }
@@ -25,12 +25,12 @@ window.SLIDES = [
     "date": "leden 2023",
     "images": [
       {
-        "src": "assets/photos/IMG_20230103_160220.jpg",
+        "src": "assets/photos/IMG_20230103_160220.webp",
         "alt": "První opravy",
         "original": "IMG_20230103_160220.jpg"
       },
       {
-        "src": "assets/photos/IMG_20230107_115300.jpg",
+        "src": "assets/photos/IMG_20230107_115300.webp",
         "alt": "První opravy",
         "original": "IMG_20230107_115300.jpg"
       }
@@ -43,12 +43,12 @@ window.SLIDES = [
     "date": "únor 2023",
     "images": [
       {
-        "src": "assets/photos/IMG_20230213_160659.jpg",
+        "src": "assets/photos/IMG_20230213_160659.webp",
         "alt": "Odvodnění komunikace",
         "original": "IMG_20230213_160659.jpg"
       },
       {
-        "src": "assets/photos/IMG_20230213_161621.jpg",
+        "src": "assets/photos/IMG_20230213_161621.webp",
         "alt": "Odvodnění komunikace",
         "original": "IMG_20230213_161621.jpg"
       }
@@ -79,7 +79,7 @@ window.SLIDES = [
     "date": "únor 2023",
     "images": [
       {
-        "src": "assets/photos/IMG_20230220_172809.jpg",
+        "src": "assets/photos/IMG_20230220_172809.webp",
         "alt": "Místo pro nový úřad",
         "original": "IMG_20230220_172809.jpg"
       }
@@ -92,12 +92,12 @@ window.SLIDES = [
     "date": "září 2023",
     "images": [
       {
-        "src": "assets/photos/IMG_20230921_151140.jpg",
+        "src": "assets/photos/IMG_20230921_151140.webp",
         "alt": "Začínáme od základů",
         "original": "IMG_20230921_151140.jpg"
       },
       {
-        "src": "assets/photos/IMG_20230926_162624.jpg",
+        "src": "assets/photos/IMG_20230926_162624.webp",
         "alt": "Začínáme od základů",
         "original": "IMG_20230926_162624.jpg"
       }
@@ -110,12 +110,12 @@ window.SLIDES = [
     "date": "září 2023 – říjen 2023",
     "images": [
       {
-        "src": "assets/photos/IMG_20230927_143953.jpg",
+        "src": "assets/photos/IMG_20230927_143953.webp",
         "alt": "Základy získávají tvar",
         "original": "IMG_20230927_143953.jpg"
       },
       {
-        "src": "assets/photos/IMG_20231016_151342.jpg",
+        "src": "assets/photos/IMG_20231016_151342.webp",
         "alt": "Základy získávají tvar",
         "original": "IMG_20231016_151342.jpg"
       }
@@ -128,12 +128,12 @@ window.SLIDES = [
     "date": "říjen 2023 – listopad 2023",
     "images": [
       {
-        "src": "assets/photos/IMG_20231022_140359.jpg",
+        "src": "assets/photos/IMG_20231022_140359.webp",
         "alt": "Příprava pod základovou desku",
         "original": "IMG_20231022_140359.jpg"
       },
       {
-        "src": "assets/photos/IMG_20231110_163251.jpg",
+        "src": "assets/photos/IMG_20231110_163251.webp",
         "alt": "Příprava pod základovou desku",
         "original": "IMG_20231110_163251.jpg"
       }
@@ -146,7 +146,7 @@ window.SLIDES = [
     "date": "březen 2024",
     "images": [
       {
-        "src": "assets/photos/IMG_20240311_101725.jpg",
+        "src": "assets/photos/IMG_20240311_101725.webp",
         "alt": "Základová deska",
         "original": "IMG_20240311_101725.jpg"
       }
@@ -159,12 +159,12 @@ window.SLIDES = [
     "date": "duben 2024",
     "images": [
       {
-        "src": "assets/photos/IMG_20240415_192738.jpg",
+        "src": "assets/photos/IMG_20240415_192738.webp",
         "alt": "Rostou obvodové zdi",
         "original": "IMG_20240415_192738.jpg"
       },
       {
-        "src": "assets/photos/IMG_20240425_150545.jpg",
+        "src": "assets/photos/IMG_20240425_150545.webp",
         "alt": "Rostou obvodové zdi",
         "original": "IMG_20240425_150545.jpg"
       }
@@ -177,12 +177,12 @@ window.SLIDES = [
     "date": "duben 2024 – květen 2024",
     "images": [
       {
-        "src": "assets/photos/IMG_20240430_165757.jpg",
+        "src": "assets/photos/IMG_20240430_165757.webp",
         "alt": "Budova dostává podobu",
         "original": "IMG_20240430_165757.jpg"
       },
       {
-        "src": "assets/photos/IMG_20240528_194843.jpg",
+        "src": "assets/photos/IMG_20240528_194843.webp",
         "alt": "Budova dostává podobu",
         "original": "IMG_20240528_194843.jpg"
       }
@@ -195,12 +195,12 @@ window.SLIDES = [
     "date": "červen 2024",
     "images": [
       {
-        "src": "assets/photos/IMG_20240624_143802.jpg",
+        "src": "assets/photos/IMG_20240624_143802.webp",
         "alt": "Konstrukce střechy",
         "original": "IMG_20240624_143802.jpg"
       },
       {
-        "src": "assets/photos/IMG_20240624_195256.jpg",
+        "src": "assets/photos/IMG_20240624_195256.webp",
         "alt": "Konstrukce střechy",
         "original": "IMG_20240624_195256.jpg"
       }
@@ -213,12 +213,12 @@ window.SLIDES = [
     "date": "červen 2024",
     "images": [
       {
-        "src": "assets/photos/IMG_20240625_201819.jpg",
+        "src": "assets/photos/IMG_20240625_201819.webp",
         "alt": "Střecha nad novým úřadem",
         "original": "IMG_20240625_201819.jpg"
       },
       {
-        "src": "assets/photos/IMG_20240628_145628.jpg",
+        "src": "assets/photos/IMG_20240628_145628.webp",
         "alt": "Střecha nad novým úřadem",
         "original": "IMG_20240628_145628.jpg"
       }
@@ -231,12 +231,12 @@ window.SLIDES = [
     "date": "září 2024",
     "images": [
       {
-        "src": "assets/photos/IMG_20240919_124957.jpg",
+        "src": "assets/photos/IMG_20240919_124957.webp",
         "alt": "Okna a dveře",
         "original": "IMG_20240919_124957.jpg"
       },
       {
-        "src": "assets/photos/IMG_20240919_125008.jpg",
+        "src": "assets/photos/IMG_20240919_125008.webp",
         "alt": "Okna a dveře",
         "original": "IMG_20240919_125008.jpg"
       }
@@ -249,7 +249,7 @@ window.SLIDES = [
     "date": "listopad 2024",
     "images": [
       {
-        "src": "assets/photos/IMG_20241127_150327.jpg",
+        "src": "assets/photos/IMG_20241127_150327.webp",
         "alt": "Práce v interiéru",
         "original": "IMG_20241127_150327.jpg"
       }
@@ -262,12 +262,12 @@ window.SLIDES = [
     "date": "únor 2025",
     "images": [
       {
-        "src": "assets/photos/IMG_20250217_150907.jpg",
+        "src": "assets/photos/IMG_20250217_150907.webp",
         "alt": "Podlahy a vnitřní prostory",
         "original": "IMG_20250217_150907.jpg"
       },
       {
-        "src": "assets/photos/IMG_20250217_151001.jpg",
+        "src": "assets/photos/IMG_20250217_151001.webp",
         "alt": "Podlahy a vnitřní prostory",
         "original": "IMG_20250217_151001.jpg"
       }
@@ -280,7 +280,7 @@ window.SLIDES = [
     "date": "březen 2025",
     "images": [
       {
-        "src": "assets/photos/IMG_20250306_174736.jpg",
+        "src": "assets/photos/IMG_20250306_174736.webp",
         "alt": "Osvětlení",
         "original": "IMG_20250306_174736.jpg"
       }
@@ -293,12 +293,12 @@ window.SLIDES = [
     "date": "duben 2025",
     "images": [
       {
-        "src": "assets/photos/IMG_20250403_174721.jpg",
+        "src": "assets/photos/IMG_20250403_174721.webp",
         "alt": "Úpravy kolem budovy",
         "original": "IMG_20250403_174721.jpg"
       },
       {
-        "src": "assets/photos/IMG_20250410_174955.jpg",
+        "src": "assets/photos/IMG_20250410_174955.webp",
         "alt": "Úpravy kolem budovy",
         "original": "IMG_20250410_174955.jpg"
       }
@@ -311,12 +311,12 @@ window.SLIDES = [
     "date": "duben 2025",
     "images": [
       {
-        "src": "assets/photos/IMG_20250410_175134.jpg",
+        "src": "assets/photos/IMG_20250410_175134.webp",
         "alt": "Zateplení fasády",
         "original": "IMG_20250410_175134.jpg"
       },
       {
-        "src": "assets/photos/IMG_20250416_143737.jpg",
+        "src": "assets/photos/IMG_20250416_143737.webp",
         "alt": "Výkopové práce pro vodu a elektřinu",
         "original": "IMG_20250416_143737.jpg"
       }
@@ -329,12 +329,12 @@ window.SLIDES = [
     "date": "duben 2025 – červen 2025",
     "images": [
       {
-        "src": "assets/photos/IMG_20250430_171143.jpg",
+        "src": "assets/photos/IMG_20250430_171143.webp",
         "alt": "Vnitřní obklady",
         "original": "IMG_20250430_171143.jpg"
       },
       {
-        "src": "assets/photos/IMG_20250611_193819.jpg",
+        "src": "assets/photos/IMG_20250611_193819.webp",
         "alt": "Vnitřní obklady",
         "original": "IMG_20250611_193819.jpg"
       }
@@ -347,12 +347,12 @@ window.SLIDES = [
     "date": "květen 2025",
     "images": [
       {
-        "src": "assets/photos/IMG_20250512_162846.jpg",
+        "src": "assets/photos/IMG_20250512_162846.webp",
         "alt": "Nová podoba úřadu",
         "original": "IMG_20250512_162846.jpg"
       },
       {
-        "src": "assets/photos/IMG_20250512_162912.jpg",
+        "src": "assets/photos/IMG_20250512_162912.webp",
         "alt": "Nová podoba úřadu",
         "original": "IMG_20250512_162912.jpg"
       }
@@ -365,7 +365,7 @@ window.SLIDES = [
     "date": "červen 2025",
     "images": [
       {
-        "src": "assets/photos/IMG_20250611_193513.jpg",
+        "src": "assets/photos/IMG_20250611_193513.webp",
         "alt": "Prostor před úřadem",
         "original": "IMG_20250611_193513.jpg"
       }
@@ -378,7 +378,7 @@ window.SLIDES = [
     "date": "srpen 2025",
     "images": [
       {
-        "src": "assets/photos/IMG_20250825_194907.jpg",
+        "src": "assets/photos/IMG_20250825_194907.webp",
         "alt": "Vytápění",
         "original": "IMG_20250825_194907.jpg"
       }
@@ -391,7 +391,7 @@ window.SLIDES = [
     "date": "září 2025",
     "images": [
       {
-        "src": "assets/photos/IMG_20250904_162247.jpg",
+        "src": "assets/photos/IMG_20250904_162247.webp",
         "alt": "Jímka",
         "original": "IMG_20250904_162247.jpg"
       }
@@ -404,7 +404,7 @@ window.SLIDES = [
     "date": "říjen 2025",
     "images": [
       {
-        "src": "assets/photos/IMG_20251002_164328.jpg",
+        "src": "assets/photos/IMG_20251002_164328.webp",
         "alt": "Komín",
         "original": "IMG_20251002_164328.jpg"
       }
@@ -417,12 +417,12 @@ window.SLIDES = [
     "date": "listopad 2025",
     "images": [
       {
-        "src": "assets/photos/IMG_20251102_150650.jpg",
+        "src": "assets/photos/IMG_20251102_150650.webp",
         "alt": "Zázemí pro každodenní provoz",
         "original": "IMG_20251102_150650.jpg"
       },
       {
-        "src": "assets/photos/IMG_20251102_150816.jpg",
+        "src": "assets/photos/IMG_20251102_150816.webp",
         "alt": "Zázemí pro každodenní provoz",
         "original": "IMG_20251102_150816.jpg"
       }
@@ -435,7 +435,7 @@ window.SLIDES = [
     "date": "listopad 2025",
     "images": [
       {
-        "src": "assets/photos/IMG_20251102_150724.jpg",
+        "src": "assets/photos/IMG_20251102_150724.webp",
         "alt": "Místo pro setkávání",
         "original": "IMG_20251102_150724.jpg"
       }
@@ -448,12 +448,12 @@ window.SLIDES = [
     "date": "listopad 2025",
     "images": [
       {
-        "src": "assets/photos/IMG_20251102_150844.jpg",
+        "src": "assets/photos/IMG_20251102_150844.webp",
         "alt": "Od stavby k hotovým prostorám",
         "original": "IMG_20251102_150844.jpg"
       },
       {
-        "src": "assets/photos/IMG_20251102_150724.jpg",
+        "src": "assets/photos/IMG_20251102_150724.webp",
         "alt": "Od stavby k hotovým prostorám",
         "original": "IMG_20251102_150724.jpg"
       }
@@ -466,12 +466,12 @@ window.SLIDES = [
     "date": "Obecní projekty",
     "images": [
       {
-        "src": "assets/photos/1796470791999.jpg",
+        "src": "assets/photos/1796470791999.webp",
         "alt": "Obecní pergola",
         "original": "1796470791999.jpg"
       },
       {
-        "src": "assets/photos/1796470792005.jpg",
+        "src": "assets/photos/1796470792005.webp",
         "alt": "Obecní pergola",
         "original": "1796470792005.jpg"
       }
@@ -484,7 +484,7 @@ window.SLIDES = [
     "date": "31. října · rok neuveden",
     "images": [
       {
-        "src": "assets/photos/1796470791926.jpg",
+        "src": "assets/photos/1796470791926.webp",
         "alt": "Setkávání v obci",
         "original": "1796470791926.jpg"
       }
@@ -497,7 +497,7 @@ window.SLIDES = [
     "date": "Život v obci",
     "images": [
       {
-        "src": "assets/photos/1796470791940.jpg",
+        "src": "assets/photos/1796470791940.webp",
         "alt": "Mikulášská návštěva",
         "original": "1796470791940.jpg"
       }
@@ -510,12 +510,12 @@ window.SLIDES = [
     "date": "Život v obci",
     "images": [
       {
-        "src": "assets/photos/1796470791951.jpg",
+        "src": "assets/photos/1796470791951.webp",
         "alt": "Afrika s Tomíkem",
         "original": "1796470791951.jpg"
       },
       {
-        "src": "assets/photos/1796470791994.jpg",
+        "src": "assets/photos/1796470791994.webp",
         "alt": "Afrika s Tomíkem",
         "original": "1796470791994.jpg"
       }
@@ -528,7 +528,7 @@ window.SLIDES = [
     "date": "Život v obci",
     "images": [
       {
-        "src": "assets/photos/1796470791957.jpg",
+        "src": "assets/photos/1796470791957.webp",
         "alt": "Přípravy na čarodějnice",
         "original": "1796470791957.jpg"
       }
@@ -541,7 +541,7 @@ window.SLIDES = [
     "date": "Život v obci",
     "images": [
       {
-        "src": "assets/photos/1796470791965.jpg",
+        "src": "assets/photos/1796470791965.webp",
         "alt": "Setkání v kostele",
         "original": "1796470791965.jpg"
       }
@@ -554,17 +554,17 @@ window.SLIDES = [
     "date": "Sport v obci",
     "images": [
       {
-        "src": "assets/photos/1796470791976.jpg",
+        "src": "assets/photos/1796470791976.webp",
         "alt": "Sportovní úspěch Pavlíny Horálkové",
         "original": "1796470791976.jpg"
       },
       {
-        "src": "assets/photos/1796470791982.jpg",
+        "src": "assets/photos/1796470791982.webp",
         "alt": "Sportovní úspěch Pavlíny Horálkové",
         "original": "1796470791982.jpg"
       },
       {
-        "src": "assets/photos/1796470791987.jpg",
+        "src": "assets/photos/1796470791987.webp",
         "alt": "Sportovní úspěch Pavlíny Horálkové",
         "original": "1796470791987.jpg"
       }
@@ -577,7 +577,7 @@ window.SLIDES = [
     "date": "Závěr",
     "images": [
       {
-        "src": "assets/photos/1796470791970.jpg",
+        "src": "assets/photos/1796470791970.webp",
         "alt": "Zasněžené Hradiště",
         "original": "1796470791970.jpg"
       }
