@@ -14,6 +14,19 @@ window.SLIDES = [
     ]
   },
   {
+    "id": "s40",
+    "title": "Veřejné osvětlení",
+    "text": "Lampa veřejného osvětlení v obci.",
+    "date": "září 2025",
+    "images": [
+      {
+        "src": "assets/photos/verejne-osvetleni.webp",
+        "alt": "Lampa veřejného osvětlení na sloupu",
+        "original": "IMG_20250929_152539.jpg"
+      }
+    ]
+  },
+  {
     "id": "s02",
     "title": "První opravy",
     "text": "Schody u původního obecního úřadu: před opravou a po ní.",
@@ -455,6 +468,37 @@ window.SLIDES = [
     ]
   },
   {
+    "id": "s41",
+    "title": "Střecha autobusové zastávky",
+    "text": "Obnova střechy obecní autobusové zastávky.",
+    "date": "srpen 2025",
+    "images": [
+      {
+        "src": "assets/photos/zastavka-strecha-1.webp",
+        "alt": "Střešní krytina u autobusové zastávky",
+        "original": "IMG_20250825_142135.jpg"
+      },
+      {
+        "src": "assets/photos/zastavka-strecha-2.webp",
+        "alt": "Autobusová zastávka s obnovenou střechou",
+        "original": "IMG_20250825_142200.jpg"
+      }
+    ]
+  },
+  {
+    "id": "s42",
+    "title": "Volby v novém obecním úřadě",
+    "text": "Prostory obecního úřadu slouží také jako volební místnost.",
+    "date": "říjen 2025",
+    "images": [
+      {
+        "src": "assets/photos/volby-obecni-urad.webp",
+        "alt": "Volební místnost a volební komise",
+        "original": "IMG_20251004_115931.jpg"
+      }
+    ]
+  },
+  {
     "id": "s29",
     "title": "Obecní pergola",
     "text": "Nové zastřešené místo pro posezení.",
@@ -588,6 +632,63 @@ window.SLIDES = [
         "src": "assets/photos/1796470791965.webp",
         "alt": "Setkání v kostele",
         "original": "1796470791965.jpg"
+      }
+    ]
+  },
+  {
+    "id": "s43",
+    "title": "Přednáška Moniky Benešové",
+    "text": "Setkání s cestovatelkou a spisovatelkou v obecním domku.",
+    "date": "listopad 2026",
+    "images": [
+      {
+        "src": "assets/photos/prednaska-monika-benesova.webp",
+        "alt": "Pozvánka na přednášku Moniky Benešové 7. listopadu 2026",
+        "original": "WhatsApp Image 2026-12-06 at 16.57.10.jpeg"
+      }
+    ]
+  },
+  {
+    "id": "s44",
+    "title": "Společně na ledě",
+    "text": "Zimní bruslení dětí i dospělých.",
+    "date": "Život v obci",
+    "images": [
+      {
+        "src": "assets/photos/spolecne-brusleni.webp",
+        "alt": "Společné bruslení obyvatel",
+        "original": "WhatsApp Image 2026-12-06 at 16.54.58.jpeg"
+      },
+      {
+        "src": "assets/photos/brusleni-deti.webp",
+        "alt": "Děti při bruslení",
+        "original": "WhatsApp Image 2026-12-06 at 16.54.59.jpeg"
+      }
+    ]
+  },
+  {
+    "id": "s45",
+    "title": "Hry pro děti",
+    "text": "Společné hry a přetahování lanem.",
+    "date": "Život v obci",
+    "images": [
+      {
+        "src": "assets/photos/detske-hry-pretahovani.webp",
+        "alt": "Děti při přetahování lanem",
+        "original": "WhatsApp Image 2026-12-06 at 16.52.24.jpeg"
+      }
+    ]
+  },
+  {
+    "id": "s46",
+    "title": "Vánoční tvoření",
+    "text": "Společná příprava věnců a vánočních dekorací.",
+    "date": "Život v obci",
+    "images": [
+      {
+        "src": "assets/photos/vanocni-tvoreni.webp",
+        "alt": "Výroba věnců a vánočních dekorací",
+        "original": "WhatsApp Image 2026-12-06 at 16.53.28.jpeg"
       }
     ]
   },
