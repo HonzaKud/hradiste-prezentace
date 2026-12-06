@@ -17,3 +17,7 @@ GitHub Pages: nasazení z větve `main`, složka `/ (root)`. Není potřeba buil
 ## Velikost a načítání
 
 Fotografie jsou ve WebP, nejvýše 1600 × 1200 px, celkem přibližně 8,65 MB; dvě titulní stránky dokumentů zůstávají PNG. Slide se přepne až po načtení a dekódování všech jeho obrázků. Přednačítá se pouze následující slide. Interval automatiky běží až od dokončeného zobrazení.
+
+## Telefon
+
+Pro prohlížení prezentace doporučujeme otočit telefon na šířku. Fotografie zůstávají vedle sebe a dole je kompaktní navigace Předchozí / Další s číslem snímku. Automatika, interval a celá obrazovka jsou pod Nastavením. Na výšku se fotografie skládají pod sebe.
