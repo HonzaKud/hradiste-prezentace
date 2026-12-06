@@ -7,14 +7,9 @@ window.SLIDES = [
     "date": "Úvod",
     "images": [
       {
-        "src": "assets/photos/IMG_20251102_150724.webp",
-        "alt": "Obec Hradiště",
-        "original": "IMG_20251102_150724.jpg"
-      },
-      {
-        "src": "assets/photos/IMG_20250611_193513.webp",
-        "alt": "Obec Hradiště",
-        "original": "IMG_20250611_193513.jpg"
+        "src": "assets/photos/obecni-urad-hotovy-plot.webp",
+        "alt": "Dokončený obecní úřad s hotovým plotem",
+        "original": "aa88e2b4-3c97-4c58-a43e-2f622176bc59.jpg"
       }
     ]
   },
@@ -361,13 +356,13 @@ window.SLIDES = [
   {
     "id": "s21",
     "title": "Prostor před úřadem",
-    "text": "Úpravy plochy před budovou.",
-    "date": "červen 2025",
+    "text": "Dokončený obecní úřad a oplocení.",
+    "date": "Současná podoba",
     "images": [
       {
-        "src": "assets/photos/IMG_20250611_193513.webp",
-        "alt": "Prostor před úřadem",
-        "original": "IMG_20250611_193513.jpg"
+        "src": "assets/photos/obecni-urad-hotovy-plot.webp",
+        "alt": "Obecní úřad a dokončené oplocení",
+        "original": "aa88e2b4-3c97-4c58-a43e-2f622176bc59.jpg"
       }
     ]
   },
@@ -474,6 +469,55 @@ window.SLIDES = [
         "src": "assets/photos/1796470792005.webp",
         "alt": "Obecní pergola",
         "original": "1796470792005.jpg"
+      }
+    ]
+  },
+  {
+    "id": "s37",
+    "title": "Vodárna nad Hradištěm",
+    "text": "Zázemí pro zásobování obce vodou.",
+    "date": "Voda v obci",
+    "images": [
+      {
+        "src": "assets/photos/vodarna-1.webp",
+        "alt": "Vodárna za oplocením",
+        "original": "WhatsApp Image 2026-12-06 at 12.14.12 (2).jpeg"
+      },
+      {
+        "src": "assets/photos/vodarna-2.webp",
+        "alt": "Budova vodárny",
+        "original": "WhatsApp Image 2026-12-06 at 12.14.12 (3).jpeg"
+      }
+    ]
+  },
+  {
+    "id": "s38",
+    "title": "Oplocení obecních studní",
+    "text": "Oplocení studní realizované obcí.",
+    "date": "Voda v obci",
+    "images": [
+      {
+        "src": "assets/photos/oplocena-studna-1.webp",
+        "alt": "Oplocená obecní studna",
+        "original": "WhatsApp Image 2026-12-06 at 12.14.12 (4).jpeg"
+      },
+      {
+        "src": "assets/photos/oplocena-studna-2.webp",
+        "alt": "Oplocení další obecní studny",
+        "original": "WhatsApp Image 2026-12-06 at 12.14.12 (5).jpeg"
+      }
+    ]
+  },
+  {
+    "id": "s39",
+    "title": "Studna v krajině",
+    "text": "Další ze studní v okolí Hradiště.",
+    "date": "Voda v obci",
+    "images": [
+      {
+        "src": "assets/photos/studna-v-krajine.webp",
+        "alt": "Studna se sloupkem v okolní krajině",
+        "original": "WhatsApp Image 2026-12-06 at 12.14.12 (1).jpeg"
       }
     ]
   },
