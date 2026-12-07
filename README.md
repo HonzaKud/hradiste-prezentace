@@ -21,3 +21,16 @@ Fotografie jsou ve WebP, nejvýše 1600 × 1200 px, celkem přibližně 8,65 MB;
 ## Telefon
 
 Pro prohlížení prezentace doporučujeme otočit telefon na šířku. Fotografie zůstávají vedle sebe a dole je kompaktní navigace Předchozí / Další s číslem snímku. Automatika, interval a celá obrazovka jsou pod Nastavením. Na výšku se fotografie skládají pod sebe.
+
+## Původní vzhled a návrat
+
+Před redesignem z 7. 12. 2026 byl uložen původní vzhled: [otevřít původní verzi](https://honzakud.github.io/hradiste-prezentace/puvodni-verze/). Jde o snímek stavu s 51 slidy k tomuto datu, s fotografiemi sdílenými z assets/photos. Samostatný Git tag: `design-pred-upravou-2026-12-07`.
+
+Pro úplný návrat hlavní prezentace obnov jen tyto soubory z tagu, zkontroluj je a vytvoř nový commit (nepřepisuj historii):
+
+```powershell
+git restore --source design-pred-upravou-2026-12-07 -- index.html app.js style.css slides.js
+git add -- index.html app.js style.css slides.js
+git commit -m "Obnovit puvodni vzhled prezentace"
+git push origin main
+```
