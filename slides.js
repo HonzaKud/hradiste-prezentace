@@ -592,6 +592,24 @@ window.SLIDES = [
     ]
   },
   {
+    "id": "s49",
+    "title": "Mikuláš, čert a anděl",
+    "text": "Mikulášské setkání v Hradišti.",
+    "date": "Život v obci",
+    "images": [
+      {
+        "src": "assets/photos/mikulas-cert-andel-1.webp",
+        "alt": "Mikuláš, čert a anděl u ohně",
+        "original": "2026-12-07-mikulas-cert-andel-1.jpg"
+      },
+      {
+        "src": "assets/photos/mikulas-cert-andel-2.webp",
+        "alt": "Mikuláš s čertem a andělem",
+        "original": "2026-12-07-mikulas-cert-andel-2.jpg"
+      }
+    ]
+  },
+  {
     "id": "s32",
     "title": "Afrika s Tomíkem",
     "text": "Cestovatelská beseda a společné setkání.",
@@ -680,6 +698,24 @@ window.SLIDES = [
     ]
   },
   {
+    "id": "s50",
+    "title": "Dětský den na rybníce",
+    "text": "Projížďky na lodích při dětském dni v Hradišti.",
+    "date": "Život v obci",
+    "images": [
+      {
+        "src": "assets/photos/detsky-den-rybnik-1.webp",
+        "alt": "Lodě na rybníce při dětském dni",
+        "original": "2026-12-07-detsky-den-rybnik-1.jpg"
+      },
+      {
+        "src": "assets/photos/detsky-den-rybnik-2.webp",
+        "alt": "Projížďka na lodi na hradišťském rybníce",
+        "original": "2026-12-07-detsky-den-rybnik-2.jpg"
+      }
+    ]
+  },
+  {
     "id": "s46",
     "title": "Vánoční tvoření",
     "text": "Společná příprava věnců a vánočních dekorací.",
@@ -689,6 +725,32 @@ window.SLIDES = [
         "src": "assets/photos/vanocni-tvoreni.webp",
         "alt": "Výroba věnců a vánočních dekorací",
         "original": "WhatsApp Image 2026-12-06 at 16.53.28.jpeg"
+      }
+    ]
+  },
+  {
+    "id": "s47",
+    "title": "Zdobení vánočního stromku",
+    "text": "Společná příprava vánoční výzdoby v obci.",
+    "date": "Život v obci",
+    "images": [
+      {
+        "src": "assets/photos/zdobeni-vanocniho-stromku.webp",
+        "alt": "Zdobení vánočního stromku v Hradišti",
+        "original": "2026-12-07-zdobeni-vanocniho-stromku.jpg"
+      }
+    ]
+  },
+  {
+    "id": "s48",
+    "title": "Společný výšlap na Blaník",
+    "text": "Výlet obyvatel Hradiště na Blaník.",
+    "date": "Život v obci",
+    "images": [
+      {
+        "src": "assets/photos/vyslap-na-blanik.webp",
+        "alt": "Účastníci společného výšlapu na Blaník",
+        "original": "2026-12-07-vyslap-na-blanik.jpg"
       }
     ]
   },
