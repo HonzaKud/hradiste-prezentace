@@ -572,7 +572,7 @@ window.SLIDES = [
     "date": "31. října · rok neuveden",
     "images": [
       {
-        "src": "assets/photos/1796470791926.webp",
+        "src": "assets/photos/halloween-bez-okraju.webp",
         "alt": "Setkávání v obci",
         "original": "1796470791926.jpg"
       }
@@ -735,7 +735,7 @@ window.SLIDES = [
     "date": "Život v obci",
     "images": [
       {
-        "src": "assets/photos/zdobeni-vanocniho-stromku.webp",
+        "src": "assets/photos/zdobeni-vanocniho-stromku-bez-okraju.webp",
         "alt": "Zdobení vánočního stromku v Hradišti",
         "original": "2026-12-07-zdobeni-vanocniho-stromku.jpg"
       }
