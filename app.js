@@ -3,6 +3,26 @@ const slides=window.SLIDES,$=id=>document.getElementById(id);
 let current=0,shown=-1,generation=0,timer=null,playing=false;
 const cache=new Map(),status=$("loading-status");
 const portraitScreen=window.matchMedia("(max-width:700px) and (orientation:portrait)");
+const intro=$("intro"),introVideo=$("intro-video");
+let introActive=false,introStarting=false;
+function showIntro(){
+ introActive=true;intro.hidden=false;$("slide").inert=true;$("slide-controls").inert=true;$("slide-controls").hidden=true;$("intro-start").focus();
+}
+function finishIntro(){
+ if(!introActive)return;
+ introActive=false;introStarting=false;introVideo.pause();introVideo.removeAttribute("src");introVideo.load();intro.hidden=true;
+ $("slide").inert=false;$("slide-controls").inert=false;$("slide-controls").hidden=false;pause();current=0;render();$("settings").querySelector("summary").focus();
+}
+async function playIntro(){
+ if(!introActive||introStarting)return;
+ introStarting=true;$("intro-status").textContent="Načítání přeletu…";$("intro-start").disabled=true;
+ if(!introVideo.getAttribute("src"))introVideo.src="assets/video/hradiste-prelet.mp4";
+ try{await introVideo.play();if(!introActive)return;$("intro-status").textContent="";$("intro-start").hidden=true;}
+ catch(error){if(!introActive)return;introStarting=false;$("intro-start").disabled=false;$("intro-status").textContent="Přelet nelze spustit. Zkus to znovu nebo pokračuj tlačítkem Přeskočit.";}
+}
+$("intro-start").onclick=playIntro;$("intro-skip").onclick=finishIntro;
+introVideo.addEventListener("ended",finishIntro);
+introVideo.addEventListener("error",()=>{if(!introActive)return;introStarting=false;$("intro-start").hidden=false;$("intro-start").disabled=false;$("intro-status").textContent="Video není dostupné. Pokračuj tlačítkem Přeskočit.";});
 function loadPhoto(photo){
  if(!cache.has(photo.src)){
   const promise=new Promise((resolve,reject)=>{
@@ -34,5 +54,5 @@ function start(){playing=true;$("play").textContent="Pozastavit";$("play").setAt
 function move(delta){$("settings").open=false;pause();current=Math.max(0,Math.min(slides.length-1,current+delta));render(true)}
 $("prev").onclick=()=>move(-1);$("next").onclick=()=>move(1);$("play").onclick=()=>playing?pause():start();
 $("full").onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.body.requestFullscreen()}catch(e){alert("Použij klávesu F11 pro celou obrazovku.")}};
-document.addEventListener("keydown",e=>{if(["SELECT","INPUT","TEXTAREA"].includes(e.target.tagName))return;if(e.key==="ArrowRight"){e.preventDefault();move(1)}if(e.key==="ArrowLeft"){e.preventDefault();move(-1)}if(e.code==="Space"&&!["BUTTON","SUMMARY"].includes(e.target.tagName)){e.preventDefault();playing?pause():start()}if(e.key==="Home"||e.key==="End"){pause();current=e.key==="Home"?0:slides.length-1;render(true)}});
-const found=slides.findIndex(s=>"#"+s.id===location.hash);if(found>=0)current=found;render();
+document.addEventListener("keydown",e=>{if(introActive){if(e.code==="Space"&&e.target.tagName==="BUTTON")return;if(e.key==="Escape"){e.preventDefault();finishIntro()}else if(e.key==="ArrowRight"||e.code==="Space"){e.preventDefault();if(!e.repeat)playIntro()}return;}if(["SELECT","INPUT","TEXTAREA"].includes(e.target.tagName))return;if(e.key==="ArrowRight"){e.preventDefault();move(1)}if(e.key==="ArrowLeft"){e.preventDefault();move(-1)}if(e.code==="Space"&&!["BUTTON","SUMMARY"].includes(e.target.tagName)){e.preventDefault();playing?pause():start()}if(e.key==="Home"||e.key==="End"){pause();current=e.key==="Home"?0:slides.length-1;render(true)}});
+const found=slides.findIndex(s=>"#"+s.id===location.hash);if(found>=0){intro.hidden=true;current=found;render()}else showIntro();
