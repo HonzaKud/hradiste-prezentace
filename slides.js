@@ -470,13 +470,13 @@ window.SLIDES = [
   {
     "id": "s41",
     "title": "Střecha autobusové zastávky",
-    "text": "Obnova střechy obecní autobusové zastávky.",
-    "date": "srpen 2025",
+    "text": "Autobusová zastávka před výměnou střechy a po ní.",
+    "date": "Obecní úpravy",
     "images": [
       {
-        "src": "assets/photos/zastavka-strecha-1.webp",
-        "alt": "Střešní krytina u autobusové zastávky",
-        "original": "IMG_20250825_142135.jpg"
+        "src": "assets/photos/zastavka-puvodni-strecha.webp",
+        "alt": "Autobusová zastávka s původní střechou",
+        "original": "2026-12-07-zastavka-puvodni-strecha.jpg"
       },
       {
         "src": "assets/photos/zastavka-strecha-2.webp",
@@ -566,6 +566,24 @@ window.SLIDES = [
     ]
   },
   {
+    "id": "s52",
+    "title": "Nový obecní štěpkovač",
+    "text": "Pořízení štěpkovače pro údržbu obecní zeleně.",
+    "date": "Vybavení obce",
+    "images": [
+      {
+        "src": "assets/photos/stepkovac-1.webp",
+        "alt": "Nově pořízený obecní štěpkovač",
+        "original": "2026-12-07-stepkovac-1.jpg"
+      },
+      {
+        "src": "assets/photos/stepkovac-2.webp",
+        "alt": "Obecní štěpkovač v zázemí",
+        "original": "2026-12-07-stepkovac-2.jpg"
+      }
+    ]
+  },
+  {
     "id": "s30",
     "title": "Setkávání v obci",
     "text": "Hradišťský Halloween – pozvánka pro malé i velké.",
@@ -588,24 +606,6 @@ window.SLIDES = [
         "src": "assets/photos/1796470791940.webp",
         "alt": "Mikulášská návštěva",
         "original": "1796470791940.jpg"
-      }
-    ]
-  },
-  {
-    "id": "s49",
-    "title": "Mikuláš, čert a anděl",
-    "text": "Mikulášské setkání v Hradišti.",
-    "date": "Život v obci",
-    "images": [
-      {
-        "src": "assets/photos/mikulas-cert-andel-1.webp",
-        "alt": "Mikuláš, čert a anděl u ohně",
-        "original": "2026-12-07-mikulas-cert-andel-1.jpg"
-      },
-      {
-        "src": "assets/photos/mikulas-cert-andel-2.webp",
-        "alt": "Mikuláš s čertem a andělem",
-        "original": "2026-12-07-mikulas-cert-andel-2.jpg"
       }
     ]
   },
@@ -742,6 +742,24 @@ window.SLIDES = [
     ]
   },
   {
+    "id": "s49",
+    "title": "Mikuláš, čert a anděl",
+    "text": "Mikulášské setkání v Hradišti.",
+    "date": "Život v obci",
+    "images": [
+      {
+        "src": "assets/photos/mikulas-cert-andel-1.webp",
+        "alt": "Mikuláš, čert a anděl u ohně",
+        "original": "2026-12-07-mikulas-cert-andel-1.jpg"
+      },
+      {
+        "src": "assets/photos/mikulas-cert-andel-2.webp",
+        "alt": "Mikuláš s čertem a andělem",
+        "original": "2026-12-07-mikulas-cert-andel-2.jpg"
+      }
+    ]
+  },
+  {
     "id": "s48",
     "title": "Společný výšlap na Blaník",
     "text": "Výlet obyvatel Hradiště na Blaník.",
@@ -774,6 +792,19 @@ window.SLIDES = [
         "src": "assets/photos/1796470791987.webp",
         "alt": "Sportovní úspěch Pavlíny Horálkové",
         "original": "1796470791987.jpg"
+      }
+    ]
+  },
+  {
+    "id": "s53",
+    "title": "Erb obce Hradiště",
+    "text": "Symbol naší obce.",
+    "date": "Obec Hradiště",
+    "images": [
+      {
+        "src": "assets/photos/erb-hradiste.webp",
+        "alt": "Erb obce Hradiště",
+        "original": "2026-12-07-erb-hradiste.jpg"
       }
     ]
   },
