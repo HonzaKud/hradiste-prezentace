@@ -349,37 +349,6 @@ window.SLIDES = [
     ]
   },
   {
-    "id": "s20",
-    "title": "Nová podoba úřadu",
-    "text": "Dokončená fasáda z obou stran budovy.",
-    "date": "květen 2025",
-    "images": [
-      {
-        "src": "assets/photos/IMG_20250512_162846.webp",
-        "alt": "Nová podoba úřadu",
-        "original": "IMG_20250512_162846.jpg"
-      },
-      {
-        "src": "assets/photos/IMG_20250512_162912.webp",
-        "alt": "Nová podoba úřadu",
-        "original": "IMG_20250512_162912.jpg"
-      }
-    ]
-  },
-  {
-    "id": "s21",
-    "title": "Prostor před úřadem",
-    "text": "Dokončený obecní úřad a oplocení.",
-    "date": "Současná podoba",
-    "images": [
-      {
-        "src": "assets/photos/obecni-urad-hotovy-plot.webp",
-        "alt": "Obecní úřad a dokončené oplocení",
-        "original": "aa88e2b4-3c97-4c58-a43e-2f622176bc59.jpg"
-      }
-    ]
-  },
-  {
     "id": "s22",
     "title": "Vytápění",
     "text": "Kamna v nových prostorách.",
@@ -464,6 +433,37 @@ window.SLIDES = [
         "src": "assets/photos/IMG_20251102_150724.webp",
         "alt": "Od stavby k hotovým prostorám",
         "original": "IMG_20251102_150724.jpg"
+      }
+    ]
+  },
+  {
+    "id": "s20",
+    "title": "Nová podoba úřadu",
+    "text": "Dokončená fasáda z obou stran budovy.",
+    "date": "květen 2025",
+    "images": [
+      {
+        "src": "assets/photos/IMG_20250512_162846.webp",
+        "alt": "Nová podoba úřadu",
+        "original": "IMG_20250512_162846.jpg"
+      },
+      {
+        "src": "assets/photos/IMG_20250512_162912.webp",
+        "alt": "Nová podoba úřadu",
+        "original": "IMG_20250512_162912.jpg"
+      }
+    ]
+  },
+  {
+    "id": "s21",
+    "title": "Prostor před úřadem",
+    "text": "Dokončený obecní úřad a oplocení.",
+    "date": "Současná podoba",
+    "images": [
+      {
+        "src": "assets/photos/obecni-urad-hotovy-plot.webp",
+        "alt": "Obecní úřad a dokončené oplocení",
+        "original": "aa88e2b4-3c97-4c58-a43e-2f622176bc59.jpg"
       }
     ]
   },
