@@ -6,7 +6,7 @@ Web: https://honzakud.github.io/hradiste-prezentace/
 
 ## Ovládání
 
-Otevři `index.html` nebo webovou adresu. Šipky vlevo a vpravo přepínají snímky a pozastaví automatiku. Tlačítko Spustit automaticky spustí přehrávání; interval lze vybrat. Mezerník přehrává nebo pozastavuje. Celá obrazovka je dostupná tlačítkem nebo klávesou F11. Přehrávání se zastaví na konci.
+Otevři `index.html` nebo webovou adresu. Šipky vlevo a vpravo přepínají snímky a pozastaví automatiku. V menu ⋯ je Spustit automaticky s pevným intervalem 12 sekund a volba celé obrazovky. Mezerník přehrává nebo pozastavuje. Celá obrazovka je dostupná tlačítkem nebo klávesou F11. Přehrávání se zastaví na konci.
 
 ## Úpravy
 
@@ -16,11 +16,11 @@ GitHub Pages: nasazení z větve `main`, složka `/ (root)`. Není potřeba buil
 
 ## Velikost a načítání
 
-Fotografie jsou ve WebP, nejvýše 1600 × 1200 px, celkem přibližně 8,65 MB; dvě titulní stránky dokumentů zůstávají PNG. Slide se přepne až po načtení a dekódování všech jeho obrázků. Přednačítá se pouze následující slide. Interval automatiky běží až od dokončeného zobrazení.
+Fotografie jsou ve WebP, nejvýše 1600 × 1200 px; aktuálně používané obrázky mají dohromady přibližně 13.85 MB; dvě titulní stránky dokumentů zůstávají PNG. Slide se přepne až po načtení a dekódování všech jeho obrázků. Přednačítá se pouze následující slide. Interval automatiky běží až od dokončeného zobrazení.
 
 ## Telefon
 
-Pro prohlížení prezentace doporučujeme otočit telefon na šířku. Fotografie zůstávají vedle sebe a dole je kompaktní navigace Předchozí / Další s číslem snímku. Automatika, interval a celá obrazovka jsou pod Nastavením. Na výšku se fotografie skládají pod sebe.
+Na šířku jsou fotografie vedle sebe, přepíná se šipkami po stranách. Na výšku jsou fotografie pod sebou a dotykové šipky dole. Není zde spodní ovládací pruh; automatika a celá obrazovka jsou v menu ⋯.
 
 ## Původní vzhled a návrat
 
