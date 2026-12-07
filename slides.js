@@ -789,5 +789,18 @@ window.SLIDES = [
         "original": "1796470791970.jpg"
       }
     ]
+  },
+  {
+    "id": "s51",
+    "title": "Veselé Vánoce a šťastný nový rok",
+    "text": "Přeje zastupitelstvo obce Hradiště.",
+    "date": "PF 2027",
+    "images": [
+      {
+        "src": "assets/photos/vanocni-prani-2027.webp",
+        "alt": "Vánoční a novoroční přání zastupitelstva obce Hradiště do roku 2027",
+        "original": "2026-12-07-vanocni-prani-2027.jpg"
+      }
+    ]
   }
 ];
