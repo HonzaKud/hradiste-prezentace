@@ -20,9 +20,11 @@ async function playIntro(){
  try{await introVideo.play();if(!introActive)return;$("intro-status").textContent="";$("intro-start").hidden=true;}
  catch(error){if(!introActive)return;introStarting=false;$("intro-start").disabled=false;$("intro-status").textContent="Přelet nelze spustit. Zkus to znovu nebo pokračuj tlačítkem Přeskočit.";}
 }
+if(intro){
 $("intro-start").onclick=playIntro;$("intro-skip").onclick=finishIntro;
 introVideo.addEventListener("ended",finishIntro);
 introVideo.addEventListener("error",()=>{if(!introActive)return;introStarting=false;$("intro-start").hidden=false;$("intro-start").disabled=false;$("intro-status").textContent="Video není dostupné. Pokračuj tlačítkem Přeskočit.";});
+}
 function loadPhoto(photo){
  if(!cache.has(photo.src)){
   const promise=new Promise((resolve,reject)=>{
@@ -55,4 +57,4 @@ function move(delta){$("settings").open=false;pause();current=Math.max(0,Math.mi
 $("prev").onclick=()=>move(-1);$("next").onclick=()=>move(1);$("play").onclick=()=>playing?pause():start();
 $("full").onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.body.requestFullscreen()}catch(e){alert("Použij klávesu F11 pro celou obrazovku.")}};
 document.addEventListener("keydown",e=>{if(introActive){if(e.code==="Space"&&e.target.tagName==="BUTTON")return;if(e.key==="Escape"){e.preventDefault();finishIntro()}else if(e.key==="ArrowRight"||e.code==="Space"){e.preventDefault();if(!e.repeat)playIntro()}return;}if(["SELECT","INPUT","TEXTAREA"].includes(e.target.tagName))return;if(e.key==="ArrowRight"){e.preventDefault();move(1)}if(e.key==="ArrowLeft"){e.preventDefault();move(-1)}if(e.code==="Space"&&!["BUTTON","SUMMARY"].includes(e.target.tagName)){e.preventDefault();playing?pause():start()}if(e.key==="Home"||e.key==="End"){pause();current=e.key==="Home"?0:slides.length-1;render(true)}});
-const found=slides.findIndex(s=>"#"+s.id===location.hash);if(found>=0){intro.hidden=true;current=found;render()}else showIntro();
+const found=slides.findIndex(s=>"#"+s.id===location.hash);if(found>=0){if(intro)intro.hidden=true;current=found;render()}else if(intro)showIntro();else render();
