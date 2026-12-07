@@ -6,3 +6,6 @@
 #settings{right:max(8px,env(safe-area-inset-right));bottom:max(6px,env(safe-area-inset-bottom))}summary{width:44px;height:44px;min-height:44px;padding:8px 0;text-align:center;font-size:22px;line-height:26px}summary span{margin:0}.settings-content{bottom:calc(100% + 8px)}
 
 @media(max-width:700px) and (orientation:portrait){.arrow{top:auto;bottom:max(8px,env(safe-area-inset-bottom));transform:none;height:44px;width:44px}.previous{left:16px}.next{right:64px}#number{left:72px;bottom:max(17px,env(safe-area-inset-bottom))}}
+
+/* Keep the expanded menu away from the next-slide arrow. */
+.settings-content{right:56px}

@@ -31,7 +31,7 @@ async function render(scrollToStart=false){
 }
 function pause(){playing=false;clearTimer();$("play").textContent="Spustit automaticky";$("play").setAttribute("aria-pressed","false")}
 function start(){playing=true;$("play").textContent="Pozastavit";$("play").setAttribute("aria-pressed","true");if(current===slides.length-1)current=0;render()}
-function move(delta){pause();current=Math.max(0,Math.min(slides.length-1,current+delta));render(true)}
+function move(delta){$("settings").open=false;pause();current=Math.max(0,Math.min(slides.length-1,current+delta));render(true)}
 $("prev").onclick=()=>move(-1);$("next").onclick=()=>move(1);$("play").onclick=()=>playing?pause():start();
 $("full").onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.body.requestFullscreen()}catch(e){alert("Použij klávesu F11 pro celou obrazovku.")}};
 document.addEventListener("keydown",e=>{if(["SELECT","INPUT","TEXTAREA"].includes(e.target.tagName))return;if(e.key==="ArrowRight"){e.preventDefault();move(1)}if(e.key==="ArrowLeft"){e.preventDefault();move(-1)}if(e.code==="Space"&&!["BUTTON","SUMMARY"].includes(e.target.tagName)){e.preventDefault();playing?pause():start()}if(e.key==="Home"||e.key==="End"){pause();current=e.key==="Home"?0:slides.length-1;render(true)}});
