@@ -34,7 +34,3 @@ git add -- index.html app.js style.css slides.js
 git commit -m "Obnovit puvodni vzhled prezentace"
 git push origin main
 ```
-
-## Úvodní přelet
-
-Na základní adrese se zobrazí úvod se Zemí. Spustí se kliknutím na Spustit přelet, pravou šipkou nebo mezerníkem. Tlačítko Přeskočit nebo Escape otevře první slide. Po konci videa se otevře první slide s vypnutou automatikou. Odkaz s konkrétním #sID intro přeskočí. MP4 se začne načítat až po spuštění, video je bez zvuku (muted/playsinline). Zdroje v assets/video/ZDROJE.md a v obraze.
